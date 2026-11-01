@@ -1,0 +1,14 @@
+{
+ "doc_type": "form",
+ "language": "en",
+ "form_type": "purchase_request",
+ "employee_name": "Faisal Al-Qahtani",
+ "employee_id": "E2895",
+ "department": "HR",
+ "request_date": "2026-10-14",
+ "start_date": "2026-10-22",
+ "end_date": "2026-10-24",
+ "amount": 7626.76,
+ "approver": "Noura Al-Shehri",
+ "expected_issues": []
+}

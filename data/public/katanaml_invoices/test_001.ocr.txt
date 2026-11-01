@@ -1,0 +1,31 @@
+Invoice no: 13194726
+Date of issue:  05/29/2021
+Seller:  Client:
+Hopkins and Sons  Sims PLC
+62283 Flores Tunnel  USS Kramer
+North Luis, 1A 69983  FPO AA 81651
+Tax Id: 952-73-7223  Tax Id: 995-88-9495
+IBAN:GB31LZXS20242755934691
+ITEMS
+No.  Description  Qty  um  Net price  Net worth  VAT [%]  Gross
+worth
+1.  Beach Lunch Lounge Striped  1,00  each  16,99  16,99  10%  18,69
+Shirt Dress Large Navy Blue
+White Long Sleeve Causal
+2.  Jams World Hawaiian  Dress  5,00  each  65,00  325,00  10%  357,50
+Rayon sz.L
+3.  LuLaRoe Nicole Dress Size Large  2,00  each  1,99  3,98  10%  4,38
+26
+4.  Johnny Was Medium Linen Wrap  2,00  each  89,99  179,98  10%  197,98
+Dress Dessert Rose Embroiderd
+Bohemian
+5.  Eileen Fisher Women's Long  2,00  each  15,99  31,98  10%  35,18
+Sleeve Fleece Lined Front
+Pockets Dress XS Gray
+6.  Hanna Anderson Women's L  1,00  each  24,00  24,00  10%  26,40
+Large Coral Short Sleeve Casual
+Fall Tee Shirt Dress
+SUMMARY
+VAT [%]  Net worth  Gross worth
+10%  581,93  58,19  640,12
+Total  $ 581,93  $ 58,19  $ 640,12

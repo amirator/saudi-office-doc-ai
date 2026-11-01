@@ -1,0 +1,18 @@
+Invoice no: 69934544
+Date of issue:  04/17/2014
+Seller:  Client:
+Spence-Castro  Wolfe and Sons
+547 Reynolds Trafficway Suite 938  45940 Larson Stravenue Suite 451
+Joshuabury, Rl 79742  Port Michelle, Wl 66283
+Tax Id: 965-84-3671  Tax Id: 937-77-3183
+IBAN:GB22MTVU06245364076494
+ITEMS
+No.  Description  Qty  Net price  Net worth  VAT [%]  Gross
+worth
+1.  Hammered Brass Over Stainless  4,00  each  9,99  39,96  10%  43,96
+steelStemlessWineGlasses/
+Candle Holders
+SUMMARY
+VAT [%]  Net worth  VAT  Gross worth
+10%  39,96  4,00  43,96
+Total  $ 39,96  $ 4,00  $ 43,96

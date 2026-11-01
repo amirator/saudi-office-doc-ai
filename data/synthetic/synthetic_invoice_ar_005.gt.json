@@ -1,0 +1,18 @@
+{
+ "doc_type": "invoice",
+ "language": "ar",
+ "invoice_type": "tax_invoice",
+ "invoice_number": "INV-2026-1005",
+ "issue_date": "2026-08-08",
+ "seller_name": "شركة الحجاز للإعاشة",
+ "seller_vat_number": "317799229836953",
+ "buyer_name": "مجموعة العينة الطبية",
+ "buyer_vat_number": "379318603208073",
+ "currency": "SAR",
+ "total_excl_vat": 8585.0,
+ "vat_rate": 0.15,
+ "vat_total": 1287.75,
+ "total_incl_vat": 9872.75,
+ "n_line_items": 3,
+ "expected_issues": []
+}

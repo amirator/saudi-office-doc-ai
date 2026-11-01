@@ -1,0 +1,33 @@
+Invoice no: 96051364
+Date of issue:  04/28/2020
+Seller:  Client:
+Jackson Ltd  Williams, Fowler and Phillips
+134 Catherine Valley Apt. 756  115 Mccormick Knolls
+Lake Jennifer, NE 09531  North Kevin, TN 27580
+Tax Id: 914-85-0938  Tax Id: 963-87-9620
+IBAN:GB61XXNT90578783067262
+ITEMS
+No.  Description  Qty  um  Net price  Net worth  VAT [%]  Gross
+worth
+1.  49"x22"MarbleTop Center  4,00  each  2 400,00  9 600,00  10%  10 560,00
+Table CarnelianMosaic Italian
+Art Christmas Gift Arts
+2.  6'x3'Marble Dining Center  3,00  each  6 040,40  18 121,20  10%  19 933,32
+Table With Black Top Floral
+Collectible Inlaid E963
+7'x4'BlueRandom Marble  5,00  each  8 194,09  40 970,45  10%  45 067,50
+Dining Hallway Table Top Lapis
+Lazuli InlayDecorE947A
+4.  36"Marble White Top Counter  3,00  each  3 200,00  9 600,00  10%  10 560,00
+Table Lapis Inlaid Pietradura Art
+Christmas Gifts
+5.  6'x3'White Marble Dining Table  5,00  each  6 408,49  32 042,45  10%  35 246,69
+Top Multi Inlay Floral Elephant
+Art Decor H4952
+6.  6'x3'MarbleDiningCenter  5,00  each  6 647,61  33 238,05  10%  36 561,85
+Table Marquetry Inlay Italian
+Mosaic Patio Arts H3112
+SUMMARY
+VAT [%]  Net worth  VAT  Gross worth
+10%  143 572,15  14 357,22  157 929,37
+Total  $ 143 572,15  $ 14 357,22  $ 157 929,37

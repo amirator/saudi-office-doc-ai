@@ -1,0 +1,18 @@
+{
+ "doc_type": "letter",
+ "language": "ar",
+ "reference": "REF/LEG/2026/117",
+ "letter_date": "2026-10-13",
+ "sender": "فيصل القحطاني",
+ "sender_organization": "مكتب الاستشارات الهندسية التجريبي",
+ "recipient": "سارة الحربي",
+ "subject": "إشعار تجديد العقد",
+ "route_to": "Legal",
+ "priority": "urgent",
+ "n_action_items": 2,
+ "action_deadlines": [
+  "2026-10-20",
+  "2026-11-05"
+ ],
+ "expected_issues": []
+}

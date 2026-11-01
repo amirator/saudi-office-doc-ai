@@ -1,0 +1,18 @@
+{
+ "doc_type": "letter",
+ "language": "en",
+ "reference": "REF/FIN/2026/110",
+ "letter_date": "2026-09-22",
+ "sender": "Faisal Al-Qahtani",
+ "sender_organization": "Fictional Construction Co. Jeddah",
+ "recipient": "Omar Bakr",
+ "subject": "Overdue payment for invoice",
+ "route_to": "Finance",
+ "priority": "normal",
+ "n_action_items": 2,
+ "action_deadlines": [
+  "2026-10-03",
+  "2026-10-20"
+ ],
+ "expected_issues": []
+}

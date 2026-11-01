@@ -1,0 +1,14 @@
+{
+ "doc_type": "form",
+ "language": "en",
+ "form_type": "purchase_request",
+ "employee_name": "Omar Bakr",
+ "employee_id": "E2432",
+ "department": "Legal",
+ "request_date": "2026-10-27",
+ "start_date": "2026-11-16",
+ "end_date": "2026-11-28",
+ "amount": 3718.93,
+ "approver": "Khalid Al-Otaibi",
+ "expected_issues": []
+}

@@ -1,0 +1,23 @@
+Invoice no: 84777898
+Date of issue:  06/02/2017
+Seller:  Client:
+Byrd PLC  Palmer LLC
+5954 Stewart Isle Suite 748  321 Sarah Forge
+South Sarahshire, DC 77638  North Elizabeth, KY 13557
+Tax Id: 991-72-8541  Tax Id: 947-73-4805
+IBAN:GB55NFWY80188862802477
+ITEMS
+No.  Description  Qty  um  Net price  Net worth  VAT [%]  Gross
+worth
+1.  Vintage Cobalt Blue Spiral  1,00  each  30,00  30,00  10%  33,00
+Stemmed WineGlasses-Pair
+2.  1PC Tricycle Shape Red Wine  5,00  each  32,13  160,65  10%  176,72
+Rack Cocktail Holder Wine
+Display Rack for Home Bar
+3.  Wine Glass European Style Wine  3,00  each  31,79  95,37  10%  104,91
+Glass Rackfor Home Kitchen
+BarRestaurant
+SUMMARY
+VAT [%]  Net worth  VAT  Gross worth
+10%  286,02  28,60  314,62
+Total  $ 286,02  $ 28,60  $ 314,62

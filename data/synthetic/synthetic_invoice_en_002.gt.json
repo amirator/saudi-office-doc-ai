@@ -1,0 +1,18 @@
+{
+ "doc_type": "invoice",
+ "language": "en",
+ "invoice_type": "tax_invoice",
+ "invoice_number": "INV-2026-1002",
+ "issue_date": "2026-09-02",
+ "seller_name": "Al-Waha Office Supplies Co.",
+ "seller_vat_number": "377848648876633",
+ "buyer_name": "Demo Engineering Consultants",
+ "buyer_vat_number": "344002978753473",
+ "currency": "SAR",
+ "total_excl_vat": 6742.5,
+ "vat_rate": 0.15,
+ "vat_total": 1011.38,
+ "total_incl_vat": 7753.88,
+ "n_line_items": 2,
+ "expected_issues": []
+}

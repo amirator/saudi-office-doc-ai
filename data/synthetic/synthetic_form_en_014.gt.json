@@ -1,0 +1,14 @@
+{
+ "doc_type": "form",
+ "language": "en",
+ "form_type": "leave_request",
+ "employee_name": "Khalid Al-Otaibi",
+ "employee_id": "E3767",
+ "department": "Administration",
+ "request_date": "2026-10-18",
+ "start_date": "2026-11-06",
+ "end_date": "2026-11-17",
+ "amount": null,
+ "approver": "Faisal Al-Qahtani",
+ "expected_issues": []
+}

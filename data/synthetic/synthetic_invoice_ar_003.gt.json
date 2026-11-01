@@ -1,0 +1,18 @@
+{
+ "doc_type": "invoice",
+ "language": "ar",
+ "invoice_type": "tax_invoice",
+ "invoice_number": "INV-2026-1003",
+ "issue_date": "2026-08-10",
+ "seller_name": "شركة الواحة للأدوات المكتبية",
+ "seller_vat_number": "384726714751363",
+ "buyer_name": "مجموعة العينة الطبية",
+ "buyer_vat_number": "327010798193313",
+ "currency": "SAR",
+ "total_excl_vat": 16640.0,
+ "vat_rate": 0.15,
+ "vat_total": 2496.0,
+ "total_incl_vat": 19136.0,
+ "n_line_items": 3,
+ "expected_issues": []
+}

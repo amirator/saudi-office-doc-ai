@@ -1,0 +1,20 @@
+{
+ "doc_type": "invoice",
+ "language": "ar",
+ "invoice_type": "tax_invoice",
+ "invoice_number": "INV-2026-1019",
+ "issue_date": "2026-06-27",
+ "seller_name": "شركة البحر الأحمر لحلول التقنية",
+ "seller_vat_number": "321824886193073",
+ "buyer_name": "مجموعة العينة الطبية",
+ "buyer_vat_number": "333688283472853",
+ "currency": "SAR",
+ "total_excl_vat": 5215.0,
+ "vat_rate": 0.15,
+ "vat_total": 260.75,
+ "total_incl_vat": 5475.75,
+ "n_line_items": 3,
+ "expected_issues": [
+  "vat_math"
+ ]
+}

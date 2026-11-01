@@ -1,0 +1,14 @@
+{
+ "doc_type": "form",
+ "language": "ar",
+ "form_type": "iqama_renewal",
+ "employee_name": "عمر بكر",
+ "employee_id": "E9465",
+ "department": "الشؤون القانونية",
+ "request_date": "2026-10-14",
+ "start_date": "2026-10-19",
+ "end_date": "2026-11-06",
+ "amount": null,
+ "approver": "سارة الحربي",
+ "expected_issues": []
+}

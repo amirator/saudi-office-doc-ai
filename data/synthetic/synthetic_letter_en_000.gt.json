@@ -1,0 +1,18 @@
+{
+ "doc_type": "letter",
+ "language": "en",
+ "reference": "REF/FIN/2026/100",
+ "letter_date": "2026-09-08",
+ "sender": "Khalid Al-Otaibi",
+ "sender_organization": "Demo Engineering Consultants",
+ "recipient": "Faisal Al-Qahtani",
+ "subject": "Overdue payment for invoice",
+ "route_to": "Finance",
+ "priority": "normal",
+ "n_action_items": 2,
+ "action_deadlines": [
+  "2026-10-01",
+  "2026-09-14"
+ ],
+ "expected_issues": []
+}

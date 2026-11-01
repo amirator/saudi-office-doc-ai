@@ -1,0 +1,20 @@
+{
+ "doc_type": "invoice",
+ "language": "en",
+ "invoice_type": "tax_invoice",
+ "invoice_number": "INV-2026-1018",
+ "issue_date": "2026-05-14",
+ "seller_name": "Red Sea IT Solutions LLC",
+ "seller_vat_number": "397475407207543",
+ "buyer_name": "Sample Medical Group",
+ "buyer_vat_number": "373548643906183",
+ "currency": "SAR",
+ "total_excl_vat": 1512.5,
+ "vat_rate": 0.15,
+ "vat_total": 226.88,
+ "total_incl_vat": 1740.88,
+ "n_line_items": 2,
+ "expected_issues": [
+  "total_mismatch"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "doc_type": "letter",
+ "language": "en",
+ "reference": "REF/HR/2026/106",
+ "letter_date": "2026-09-06",
+ "sender": "Sara Al-Harbi",
+ "sender_organization": "Fictional Construction Co. Jeddah",
+ "recipient": "Noura Al-Shehri",
+ "subject": "Annual leave schedule for Q3",
+ "route_to": "HR",
+ "priority": "normal",
+ "n_action_items": 2,
+ "action_deadlines": [
+  "2026-09-19",
+  "2026-09-21"
+ ],
+ "expected_issues": []
+}

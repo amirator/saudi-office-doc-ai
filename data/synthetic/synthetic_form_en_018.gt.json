@@ -1,0 +1,14 @@
+{
+ "doc_type": "form",
+ "language": "en",
+ "form_type": "purchase_request",
+ "employee_name": "Omar Bakr",
+ "employee_id": "E3943",
+ "department": "Procurement",
+ "request_date": "2026-10-15",
+ "start_date": "2026-10-21",
+ "end_date": "2026-11-03",
+ "amount": 8507.36,
+ "approver": "Sara Al-Harbi",
+ "expected_issues": []
+}

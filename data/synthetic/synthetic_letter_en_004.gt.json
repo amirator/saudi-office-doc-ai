@@ -1,0 +1,17 @@
+{
+ "doc_type": "letter",
+ "language": "en",
+ "reference": "REF/PRO/2026/104",
+ "letter_date": "2026-10-25",
+ "sender": "Khalid Al-Otaibi",
+ "sender_organization": "Fictional Construction Co. Jeddah",
+ "recipient": "Noura Al-Shehri",
+ "subject": "Quotation request for office furniture",
+ "route_to": "Procurement",
+ "priority": "normal",
+ "n_action_items": 1,
+ "action_deadlines": [
+  "2026-11-22"
+ ],
+ "expected_issues": []
+}

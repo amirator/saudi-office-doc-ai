@@ -1,0 +1,14 @@
+{
+ "doc_type": "form",
+ "language": "ar",
+ "form_type": "leave_request",
+ "employee_name": "سارة الحربي",
+ "employee_id": "E3924",
+ "department": "الشؤون القانونية",
+ "request_date": "2026-10-06",
+ "start_date": "2026-10-26",
+ "end_date": "2026-10-29",
+ "amount": null,
+ "approver": "خالد العتيبي",
+ "expected_issues": []
+}

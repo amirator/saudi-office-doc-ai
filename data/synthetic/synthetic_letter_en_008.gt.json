@@ -1,0 +1,18 @@
+{
+ "doc_type": "letter",
+ "language": "en",
+ "reference": "REF/FIN/2026/108",
+ "letter_date": "2026-09-18",
+ "sender": "Khalid Al-Otaibi",
+ "sender_organization": "Najd Cleaning Services Est.",
+ "recipient": "Faisal Al-Qahtani",
+ "subject": "Overdue payment for invoice",
+ "route_to": "Finance",
+ "priority": "normal",
+ "n_action_items": 2,
+ "action_deadlines": [
+  "2026-09-29",
+  "2026-10-04"
+ ],
+ "expected_issues": []
+}

@@ -1,0 +1,18 @@
+{
+ "doc_type": "letter",
+ "language": "en",
+ "reference": "REF/HR/2026/116",
+ "letter_date": "2026-10-14",
+ "sender": "Omar Bakr",
+ "sender_organization": "Demo Engineering Consultants",
+ "recipient": "Faisal Al-Qahtani",
+ "subject": "Annual leave schedule for Q3",
+ "route_to": "HR",
+ "priority": "normal",
+ "n_action_items": 2,
+ "action_deadlines": [
+  "2026-10-21",
+  "2026-11-02"
+ ],
+ "expected_issues": []
+}

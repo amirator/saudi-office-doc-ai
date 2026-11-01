@@ -1,0 +1,18 @@
+Invoice no: 24048799
+Date of issue:  05/21/2014
+Seller:  Client:
+Rodriguez-Jackson  Williams, Fletcher and Taylor
+4804 Riley Row Suite 059  9371 Harvey Port Suite 901
+East Edwardtown, MN 91106  South Tabitha, ID 50921
+Tax Id: 983-85-8151  Tax Id: 932-73-0724
+IBAN:GB55GZIH60469560297692
+ITEMS
+No.  Description  Qty  um  Net price  Net worth  VAT [%]  Gross
+worth
+1.  LargeBlue Long Sleeve Fit &  5,00  each  0,99  4,95  10%  5,45
+FlareDressElasticWaist
+Crochet Detail Bohemian
+SUMMARY
+VAT [%]  Net worth  VAT  Gross worth
+10%  4,95  0,50  5,45
+Total  $ 4,95  $ 0,50  $ 5,45

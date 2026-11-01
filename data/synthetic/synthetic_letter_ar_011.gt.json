@@ -1,0 +1,18 @@
+{
+ "doc_type": "letter",
+ "language": "ar",
+ "reference": "REF/FIN/2026/111",
+ "letter_date": "2026-09-15",
+ "sender": "سارة الحربي",
+ "sender_organization": "شركة البحر الأحمر لحلول التقنية",
+ "recipient": "خالد العتيبي",
+ "subject": "دفعة متأخرة لفاتورة",
+ "route_to": "Finance",
+ "priority": "normal",
+ "n_action_items": 2,
+ "action_deadlines": [
+  "2026-10-12",
+  "2026-09-25"
+ ],
+ "expected_issues": []
+}

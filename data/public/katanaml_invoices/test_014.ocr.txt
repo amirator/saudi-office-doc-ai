@@ -1,0 +1,24 @@
+Invoice no: 67856369
+Date of issue:  05/27/2020
+Seller:  Client:
+Pierce PLC  Cochran-Alvarez
+3454 Mcbride Ramp Apt. 312  488 Kenneth Mission
+New Judy, WI 36022  Port Caroltown, NY 43776
+Tax ld: 959-99-4796  Tax Id: 961-72-7276
+IBAN:GB68KEDC47196257123820
+ITEMS
+No.  Description  Qty  Net price  Net worth  VAT [%]  Gross
+worth
+1.  24 Inches Round Marble Coffee  4,00  each  446,25  1 785,00  10%  1 963,50
+TableTop Inlay Sofa Table with
+Geometrical Design
+2.  30"x30"MarbleBlackTop Table  1,00  each  2 399,00  2 399,00  10%  2 638,90
+Semi Precious Bird Art Black
+Friday Gift Décor
+3.  2 Industrial Live edge Legs 16"  2,00  each  159,28  318,56  10%  350,42
+Tall Cast Aluminum Cast Iron
+Coffee Table Bench
+SUMMARY
+VAT [%]  Net worth  VAT  Gross worth
+10%  4 502,56  450,26  4 952,82
+Total  $ 4 502,56  $ 450,26  $ 4 952,82

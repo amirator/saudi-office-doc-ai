@@ -1,0 +1,20 @@
+{
+ "doc_type": "invoice",
+ "language": "ar",
+ "invoice_type": "tax_invoice",
+ "invoice_number": "INV-2026-1001",
+ "issue_date": "2026-07-05",
+ "seller_name": "شركة البحر الأحمر لحلول التقنية",
+ "seller_vat_number": "3557616987163",
+ "buyer_name": "شركة المقاولات التجريبية بجدة",
+ "buyer_vat_number": "368469788093203",
+ "currency": "SAR",
+ "total_excl_vat": 16765.0,
+ "vat_rate": 0.15,
+ "vat_total": 2514.75,
+ "total_incl_vat": 19279.75,
+ "n_line_items": 3,
+ "expected_issues": [
+  "invalid_seller_vat"
+ ]
+}

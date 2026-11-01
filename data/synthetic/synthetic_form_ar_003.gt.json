@@ -1,0 +1,14 @@
+{
+ "doc_type": "form",
+ "language": "ar",
+ "form_type": "iqama_renewal",
+ "employee_name": "خالد العتيبي",
+ "employee_id": "E1267",
+ "department": "الشؤون الإدارية",
+ "request_date": "2026-09-30",
+ "start_date": "2026-10-21",
+ "end_date": "2026-11-03",
+ "amount": null,
+ "approver": "سارة الحربي",
+ "expected_issues": []
+}

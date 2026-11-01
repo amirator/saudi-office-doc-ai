@@ -1,0 +1,20 @@
+{
+ "doc_type": "invoice",
+ "language": "en",
+ "invoice_type": "tax_invoice",
+ "invoice_number": "INV-2026-1014",
+ "issue_date": "2026-05-26",
+ "seller_name": "Al-Waha Office Supplies Co.",
+ "seller_vat_number": "377188357951113",
+ "buyer_name": "Sample Medical Group",
+ "buyer_vat_number": "374432568855763",
+ "currency": "SAR",
+ "total_excl_vat": 2440.0,
+ "vat_rate": 0.15,
+ "vat_total": 122.0,
+ "total_incl_vat": 2562.0,
+ "n_line_items": 1,
+ "expected_issues": [
+  "vat_math"
+ ]
+}

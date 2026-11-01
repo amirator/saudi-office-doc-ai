@@ -1,0 +1,18 @@
+{
+ "doc_type": "letter",
+ "language": "en",
+ "reference": "REF/ADM/2026/114",
+ "letter_date": "2026-10-08",
+ "sender": "Noura Al-Shehri",
+ "sender_organization": "Demo Engineering Consultants",
+ "recipient": "Faisal Al-Qahtani",
+ "subject": "Office relocation arrangements",
+ "route_to": "Administration",
+ "priority": "normal",
+ "n_action_items": 2,
+ "action_deadlines": [
+  "2026-10-17",
+  "2026-10-16"
+ ],
+ "expected_issues": []
+}

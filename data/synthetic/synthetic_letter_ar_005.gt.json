@@ -1,0 +1,18 @@
+{
+ "doc_type": "letter",
+ "language": "ar",
+ "reference": "REF/LEG/2026/105",
+ "letter_date": "2026-09-15",
+ "sender": "خالد العتيبي",
+ "sender_organization": "مؤسسة نجد لخدمات النظافة",
+ "recipient": "نورة الشهري",
+ "subject": "إشعار تجديد العقد",
+ "route_to": "Legal",
+ "priority": "normal",
+ "n_action_items": 2,
+ "action_deadlines": [
+  "2026-10-05",
+  "2026-09-20"
+ ],
+ "expected_issues": []
+}

@@ -1,0 +1,30 @@
+Invoice no: 27543706
+Date of issue:  07/20/2020
+Seller:  Client:
+Kaiser, Hays and Cook  Holland PLC
+460 Richard Forge  10833 Hill Courts Suite 606
+Lake Maria, CA 86826  Collinsland, CA 60385
+Tax ld: 980-78-9083  Tax Id: 998-85-0115
+IBAN:GB82GOCR29918894344551
+ITEMS
+No.  Description  Qty  Net price  Net worth  VAT [%]  Gross
+worth
+1.  Marble Beautiful White Coffee  5,00  each  271,01  1 355,05  10%  1 490,55
+Table Top Malachite Inlay Art
+Home Decor H5372
+2.  15"x15"White Decorative  4,00  each  645,77  2 583,08  10%  2 841,39
+Coffee Table Top Lapis Lazuli
+Marquetery Patio Décor
+3.  16 Inches Marble Coffee Table  1,00  each  280,50  280,50  10%  308,55
+Top Inlay with Multi Stone at
+BorderGameTable
+4.  18"Black Marble CoffeeTable  3,00  each  377,65  1 132,95  10%  1 246,24
+Top Mother of Pearl Inlay
+Furniture Decors H1883B
+5.  7'x4' Pietra Dura Marble Dining  2,00  each  19 506,53  39 013,06  10%  42 914,37
+Hallway Table Top Inlay Design
+PatioDecorE977A
+SUMMARY
+VAT [%]  Net worth  Gross worth
+10%  44 364,64  4 436.46  48 801,10
+Total  $ 44 364,64  $ 4 436,46  $ 48 801,10

@@ -1,0 +1,14 @@
+{
+ "doc_type": "form",
+ "language": "en",
+ "form_type": "leave_request",
+ "employee_name": "Noura Al-Shehri",
+ "employee_id": "E1119",
+ "department": "Procurement",
+ "request_date": "2026-10-25",
+ "start_date": "2026-11-02",
+ "end_date": "2026-11-05",
+ "amount": null,
+ "approver": "Sara Al-Harbi",
+ "expected_issues": []
+}

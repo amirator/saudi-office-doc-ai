@@ -1,0 +1,16 @@
+Invoice no: 12222347
+Date of issue:  03/18/2017
+Seller:  Client:
+Gregory, Patterson and Fischer  Wilson PLC
+439 Hunter Land  667 Wu Ports
+South Jameschester, MT 09091  Marshallmouth, AK 03373
+Tax Id: 958-94-6606  Tax Id: 928-91-2431
+IBAN:GB10YCPS61791374226282
+ITEMS
+No.  Description  Qty  Net price  Net worth  VAT [%]  Gross
+worth
+1.  Zara Yellow Shift Dress XS  5,00  each  24,75  123,75  10%  136,13
+SUMMARY
+VAT [%]  Net worth  VAT  Gross worth
+10%  123,75  12,38  136,13
+Total  $ 123,75  $ 12,38  $ 136,13

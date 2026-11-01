@@ -1,0 +1,18 @@
+{
+ "doc_type": "invoice",
+ "language": "en",
+ "invoice_type": "tax_invoice",
+ "invoice_number": "INV-2026-1016",
+ "issue_date": "2026-08-07",
+ "seller_name": "Red Sea IT Solutions LLC",
+ "seller_vat_number": "378836550620483",
+ "buyer_name": "Fictional Construction Co. Jeddah",
+ "buyer_vat_number": "342599677500313",
+ "currency": "SAR",
+ "total_excl_vat": 17560.0,
+ "vat_rate": 0.15,
+ "vat_total": 2634.0,
+ "total_incl_vat": 20194.0,
+ "n_line_items": 2,
+ "expected_issues": []
+}

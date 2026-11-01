@@ -1,0 +1,18 @@
+{
+ "doc_type": "invoice",
+ "language": "ar",
+ "invoice_type": "tax_invoice",
+ "invoice_number": "INV-2026-1017",
+ "issue_date": "2026-05-24",
+ "seller_name": "شركة الواحة للأدوات المكتبية",
+ "seller_vat_number": "338012537392413",
+ "buyer_name": "مكتب الاستشارات الهندسية التجريبي",
+ "buyer_vat_number": "396898210460283",
+ "currency": "SAR",
+ "total_excl_vat": 6710.0,
+ "vat_rate": 0.15,
+ "vat_total": 1006.5,
+ "total_incl_vat": 7716.5,
+ "n_line_items": 1,
+ "expected_issues": []
+}

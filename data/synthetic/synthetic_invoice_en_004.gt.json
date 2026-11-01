@@ -1,0 +1,18 @@
+{
+ "doc_type": "invoice",
+ "language": "en",
+ "invoice_type": "simplified_tax_invoice",
+ "invoice_number": "INV-2026-1004",
+ "issue_date": "2026-06-03",
+ "seller_name": "Hijaz Catering Company",
+ "seller_vat_number": "328379298416223",
+ "buyer_name": null,
+ "buyer_vat_number": null,
+ "currency": "SAR",
+ "total_excl_vat": 5650.0,
+ "vat_rate": 0.15,
+ "vat_total": 847.5,
+ "total_incl_vat": 6497.5,
+ "n_line_items": 2,
+ "expected_issues": []
+}

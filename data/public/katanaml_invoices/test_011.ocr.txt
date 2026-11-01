@@ -1,0 +1,21 @@
+Invoice no: 58478169
+Date of issue:  07/04/2016
+Seller:  Client:
+Conley Ltd  Wells-Avery
+262 Jeffrey Underpass  7065 Alejandro Forks
+Jamesview,WA 14945  Lake Jeffrey, ME 59849
+Tax Id: 919-79-8417  Tax Id: 965-90-7208
+BAN:GB23MPY118052629547218
+ITEMS
+No.  Description  Qty  Net price  Net worth  VAT [%]  Gross
+worth
+1.  30InchesMarblePatioTable  3,00  each  1 023,75  3 071,25  10%  3 378,37
+Top Malachite Stone Inlaid
+Coffee Table Home Decor
+2.  48Inch MarbleRestaurant Table  3,00  each  2 692,00  8 076,00  10%  8 883,60
+Inlay with Lapis Lazuli Stone
+Dinning Table Top
+SUMMARY
+VAT [%]  Net worth  Gross worth
+10%  11 147,25  1 114,73  12 261,98
+Total  $ 11 147,25  $ 1 114,73  $ 12 261,98

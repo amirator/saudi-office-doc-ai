@@ -1,0 +1,20 @@
+{
+ "doc_type": "invoice",
+ "language": "en",
+ "invoice_type": "tax_invoice",
+ "invoice_number": "INV-2026-1000",
+ "issue_date": "2026-09-30",
+ "seller_name": "Al-Waha Office Supplies Co.",
+ "seller_vat_number": "399869879730913",
+ "buyer_name": "Fictional Construction Co. Jeddah",
+ "buyer_vat_number": "314170753645563",
+ "currency": "SAR",
+ "total_excl_vat": 41555.0,
+ "vat_rate": 0.15,
+ "vat_total": 2077.75,
+ "total_incl_vat": 43632.75,
+ "n_line_items": 3,
+ "expected_issues": [
+  "vat_math"
+ ]
+}

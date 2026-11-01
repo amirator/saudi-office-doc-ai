@@ -1,0 +1,14 @@
+{
+ "doc_type": "form",
+ "language": "ar",
+ "form_type": "leave_request",
+ "employee_name": "نورة الشهري",
+ "employee_id": "E3768",
+ "department": "الموارد البشرية",
+ "request_date": "2026-10-15",
+ "start_date": "2026-10-24",
+ "end_date": "2026-10-26",
+ "amount": null,
+ "approver": "عمر بكر",
+ "expected_issues": []
+}

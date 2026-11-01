@@ -1,0 +1,18 @@
+{
+ "doc_type": "letter",
+ "language": "en",
+ "reference": "REF/HR/2026/118",
+ "letter_date": "2026-10-24",
+ "sender": "Sara Al-Harbi",
+ "sender_organization": "Fictional Construction Co. Jeddah",
+ "recipient": "Omar Bakr",
+ "subject": "Annual leave schedule for Q3",
+ "route_to": "HR",
+ "priority": "normal",
+ "n_action_items": 2,
+ "action_deadlines": [
+  "2026-11-18",
+  "2026-11-23"
+ ],
+ "expected_issues": []
+}

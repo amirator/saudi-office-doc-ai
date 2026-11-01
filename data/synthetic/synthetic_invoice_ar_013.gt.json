@@ -1,0 +1,20 @@
+{
+ "doc_type": "invoice",
+ "language": "ar",
+ "invoice_type": "tax_invoice",
+ "invoice_number": "INV-2026-1013",
+ "issue_date": "2027-01-07",
+ "seller_name": "شركة الحجاز للإعاشة",
+ "seller_vat_number": "358280258220183",
+ "buyer_name": "مجموعة العينة الطبية",
+ "buyer_vat_number": "305154382993213",
+ "currency": "SAR",
+ "total_excl_vat": 7915.0,
+ "vat_rate": 0.15,
+ "vat_total": 1187.25,
+ "total_incl_vat": 9102.25,
+ "n_line_items": 2,
+ "expected_issues": [
+  "future_date"
+ ]
+}

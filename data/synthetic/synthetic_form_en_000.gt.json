@@ -1,0 +1,16 @@
+{
+ "doc_type": "form",
+ "language": "en",
+ "form_type": "leave_request",
+ "employee_name": "Sara Al-Harbi",
+ "employee_id": "E1756",
+ "department": "HR",
+ "request_date": "2026-10-20",
+ "start_date": "2026-11-18",
+ "end_date": "2026-11-09",
+ "amount": null,
+ "approver": "Omar Bakr",
+ "expected_issues": [
+  "end_before_start"
+ ]
+}

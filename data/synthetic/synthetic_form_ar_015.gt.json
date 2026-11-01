@@ -1,0 +1,14 @@
+{
+ "doc_type": "form",
+ "language": "ar",
+ "form_type": "iqama_renewal",
+ "employee_name": "سارة الحربي",
+ "employee_id": "E9467",
+ "department": "المشتريات",
+ "request_date": "2026-10-26",
+ "start_date": "2026-11-21",
+ "end_date": "2026-11-26",
+ "amount": null,
+ "approver": "خالد العتيبي",
+ "expected_issues": []
+}

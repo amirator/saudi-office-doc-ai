@@ -1,0 +1,20 @@
+{
+ "doc_type": "invoice",
+ "language": "ar",
+ "invoice_type": "simplified_tax_invoice",
+ "invoice_number": "INV-2026-1011",
+ "issue_date": "2026-12-14",
+ "seller_name": "مؤسسة نجد لخدمات النظافة",
+ "seller_vat_number": "365384535577873",
+ "buyer_name": null,
+ "buyer_vat_number": null,
+ "currency": "SAR",
+ "total_excl_vat": 50497.5,
+ "vat_rate": 0.15,
+ "vat_total": 7574.62,
+ "total_incl_vat": 58072.12,
+ "n_line_items": 2,
+ "expected_issues": [
+  "future_date"
+ ]
+}

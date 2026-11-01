@@ -1,0 +1,14 @@
+{
+ "doc_type": "form",
+ "language": "en",
+ "form_type": "purchase_request",
+ "employee_name": "Khalid Al-Otaibi",
+ "employee_id": "E4019",
+ "department": "Finance",
+ "request_date": "2026-09-28",
+ "start_date": "2026-10-28",
+ "end_date": "2026-11-08",
+ "amount": 4553.9,
+ "approver": "Omar Bakr",
+ "expected_issues": []
+}

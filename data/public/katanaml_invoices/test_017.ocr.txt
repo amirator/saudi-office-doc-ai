@@ -1,0 +1,31 @@
+Invoice no: 14878236
+Date of issue:  04/26/2015
+Seller:  Client:
+Hernandez, Coleman and Alvarado  Turner-Green
+6080 Justin Fort Suite 152  7245 Stephens Orchard
+Brownburgh, NC 87582  Lake Mitchellview, MI 50388
+Tax Id: 988-79-4495  Tax Id: 950-70-5065
+IBAN:GB17VARZ09653710676977
+ITEMS
+No.  Description  Qty  um  Net price  Net worth  VAT [%]  Gross
+worth
+1.  Cabi5610Striped WhiteBlue  3,00  each  48,99  146,97  10%  161,67
+Launch Maxi Dress Womens Sz
+2.  Boden black blue floral short  2,00  each  36,99  73,98  10%  81,38
+sleeve dress size 6
+3.  Ann Taylor LOFT 3/4 Knit Sleeve  4,00  each  8,00  32,00  10%  35,20
+Dress Size 0
+4.  Divided Black Asymmetrical  2,00  each  7,99  15,98  10%  17,58
+Dress -size 8 - NWT
+5.  WomenElegantFashion O-Neck  4,00  each  12,00  48,00  10%  52,80
+Knee LengthShortSleeveRetro
+Floral Print Dress
+6.  Vintage 90s Sostanza Plus Size  3,00  each  49,96  149,88  10%  164,87
+Dress 22W Floral Cottagecore
+7.  Matilda Jane Women's Light  1,00  each  50,00  50,00  10%  55,00
+Rising HighLow Green Floral
+Dress Size L Pockets
+SUMMARY
+VAT [%]  Net worth  VAT  Gross worth
+10%  516,81  51,68  568,49
+Total  $ 516,81  $ 51,68  $ 568,49

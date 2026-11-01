@@ -1,0 +1,18 @@
+{
+ "doc_type": "invoice",
+ "language": "en",
+ "invoice_type": "tax_invoice",
+ "invoice_number": "INV-2026-1006",
+ "issue_date": "2026-09-05",
+ "seller_name": "Najd Cleaning Services Est.",
+ "seller_vat_number": "326468616425243",
+ "buyer_name": "Fictional Construction Co. Jeddah",
+ "buyer_vat_number": "377647258771883",
+ "currency": "SAR",
+ "total_excl_vat": 1360.0,
+ "vat_rate": 0.15,
+ "vat_total": 204.0,
+ "total_incl_vat": 1564.0,
+ "n_line_items": 1,
+ "expected_issues": []
+}

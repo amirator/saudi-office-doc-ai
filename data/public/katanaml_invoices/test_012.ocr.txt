@@ -1,0 +1,27 @@
+Invoice no: 90508672
+Date of issue:  04/16/2020
+Seller:  Client:
+Stone-Waller  Shaw Group
+53428 Peter Dale Apt. 293  58420 John Turnpike Suite 767
+Amberchester, IA 57427  North Ricardo, NV 32611
+Tax ld: 994-99-6683  Tax Id: 914-79-8228
+IBAN:GB61GZVZ46496690777484
+ITEMS
+No.  Description  Qty  um  Net price  Net worth  VAT [%]  Gross
+worth
+1.  SOFA SET  2,00  each  250,00  500,00  10%  550,00
+2.  Real Madrid Inflatable Chair  3,00  each  43,95  131,85  10%  145,04
+(SG16136)
+3.  13 Inch Marble Coffee Table  4,00  each  301,75  1 207,00  10%  1 327,70
+Stone Game Table Mother of
+Pearl with Check Pattern
+4.  CarnelianStone Floral Pattern  2,00  each  993,75  1 987,50  10%  2 186,25
+Dinette Table Top Marble Coffee
+Table 30 Inches
+5.  3'x2' Black Marvels Top Dining  1,00  each  2 585,00  2 585,00  10%  2 843,50
+TableItalian HandmadeFloral
+Art Christmas Gift
+SUMMARY
+VAT [%]  Net worth  Gross worth
+10%  6 411,35  641,14  7 052,49
+Total  $ 6 411,35  $ 641,14  $ 7 052,49
