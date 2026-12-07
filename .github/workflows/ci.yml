@@ -1,17 +1,36 @@
 name: ci
-on: [push, pull_request]
+on: [push, pull_request, workflow_dispatch]
 jobs:
   test:
     runs-on: ubuntu-latest
     strategy:
-      matrix: {python-version: ["3.10", "3.12"]}
+      matrix: {python-version: ["3.13"]}  # the version the results were produced with
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "${{ matrix.python-version }}"}
-      - run: pip install -e ".[dev]"
-      - run: pytest -q
-      - name: Mock benchmark (no API key needed; uses cached OCR text for public images)
+      - run: pip install -r requirements.txt && pip install -e . --no-deps
+      - name: Unit tests (no model, no images, no network)
+        run: pytest -q -m "not slow"
+      - name: Re-score committed predictions and check the published numbers reproduce
+        run: |
+          python scripts/score.py
+          git diff --exit-code reports/receipt_eval/results.json reports/receipt_eval/results.csv
+      - name: Mock benchmark (synthetic office documents, unchanged from v0.1)
         run: sodai benchmark --provider mock --out reports/ci_benchmark_mock.json
+  slow-eval:
+    # Manual only: downloads ~2.5 GB (datasets + GGUF model) and runs ~1.5 h of CPU inference.
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - run: sudo apt-get update && sudo apt-get install -y tesseract-ocr tesseract-ocr-ara
+      - run: python -m venv .venv && .venv/bin/pip install -r requirements-eval.txt && .venv/bin/pip install -e . --no-deps
+      - run: make data model ocr gold mutations
+      - run: rm -rf eval/predictions && make eval score
+      - run: .venv/bin/python -m pytest -q -m slow
       - uses: actions/upload-artifact@v4
-        with: {name: benchmark, path: reports/ci_benchmark_mock.json}
+        with: {name: receipt-eval, path: reports/receipt_eval}

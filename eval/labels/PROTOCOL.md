@@ -7,7 +7,7 @@ These are not expert or multi-annotator labels. Treat every score on this set as
 before the first CORU OCR or extraction call. You can check that in the git history.
 
 ## Which receipts
-- Source: CORU (Abdallamahgoub/CORU on Hugging Face, `Receipt/test.json`, licence CC-BY-4.0 per the dataset card),
+- Source: CORU (abdoelsayed/CORU on Hugging Face, `Receipt/test.json`, licence CC-BY-4.0 per the dataset card),
   pinned at revision `b032b74f…` (see `data/external/MANIFEST.json`).
 - Candidate order: frozen in `eval/splits/coru_ar_candidates.json` (seed 2026). That covers 2,923 test images with
   Merchant, date and total boxes, shuffled, first 200 kept. The freeze was committed before labelling.
@@ -17,7 +17,7 @@ before the first CORU OCR or extraction call. You can check that in the git hist
   Arabic script** (`script=arabic`) and **20 whose total label is Latin or mixed** (`script=latin_mixed`).
   - Handwritten or illegible receipts were skipped.
   - Once the Arabic quota was full, further Arabic-script receipts were skipped.
-  - Every skip and its reason is in `coru_skipped.csv` (5 rows). The last receipt labelled is candidate 97.
+  - Every skip and its reason is in `coru_skipped.csv` (5 rows). The last receipt labelled is candidate 97. (`order` is the 0-based index in the frozen candidate list.)
 - Where these receipts come from: retail, restaurant, pharmacy and fuel receipts from Egypt, 2021–2022, mostly EGP. They are **not
   Saudi** and they are **not office mail**.
 

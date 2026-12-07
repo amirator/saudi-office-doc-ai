@@ -1,0 +1,12 @@
+# Full local evaluation (OCR + local model + demo). CPU only; no API keys.
+-r requirements.txt
+llama-cpp-python==0.3.36
+rapidocr-onnxruntime==1.4.4
+onnxruntime==1.32.0
+opencv-python==5.1.0.95
+pyarrow==26.0.1
+pillow==13.0.0
+requests==2.34.2
+streamlit==1.68.0
+playwright==1.63.0
+# system: tesseract-ocr 5.5.0 with tesseract-ocr-ara, tesseract-ocr-eng (apt)

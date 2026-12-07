@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "saudi-office-doc-ai"
 version = "0.1.0"
-description = "GPT-4o structured extraction for Arabic/English Saudi office documents: ZATCA-style invoices, letters, forms"
+description = "Local, CPU-only receipt extraction (Qwen2.5-1.5B GGUF) with arithmetic checks and a review queue, evaluated on public receipts; plus the earlier synthetic office-document demo"
 authors = [{name = "Amir Khan"}]
 license = {text = "MIT"}
 requires-python = ">=3.10"
@@ -21,3 +21,6 @@ sodai = "sodai.cli:main"
 
 [tool.setuptools]
 packages = ["sodai", "sodai.providers"]
+
+[tool.pytest.ini_options]
+markers = ["slow: runs the local GGUF model (needs `make model`); excluded from CI"]

@@ -1,0 +1,40 @@
+{"id": "cord-valid-0", "set": "cord", "gold": {"total": "45,500"}, "gold_alt": {}, "meta": {"arith": {"total": "45,500"}}}
+{"id": "cord-valid-1", "set": "cord", "gold": {"total": "23.000"}, "gold_alt": {}, "meta": {"arith": {"total": "23.000"}}}
+{"id": "cord-valid-9", "set": "cord", "gold": {"total": "20,000"}, "gold_alt": {}, "meta": {"arith": {"total": "20,000"}}}
+{"id": "cord-valid-10", "set": "cord", "gold": {"total": "60.000"}, "gold_alt": {}, "meta": {"arith": {"total": "60.000"}}}
+{"id": "cord-valid-11", "set": "cord", "gold": {"subtotal": "81.000", "tax": "8.100", "total": "89.100"}, "gold_alt": {}, "meta": {"arith": {"total": "89.100", "subtotal": "81.000", "tax": "8.100"}}}
+{"id": "cord-valid-12", "set": "cord", "gold": {"total": "72.000"}, "gold_alt": {}, "meta": {"arith": {"total": "72.000"}}}
+{"id": "cord-valid-13", "set": "cord", "gold": {"subtotal": "41,364", "tax": "4,136", "total": "45,500"}, "gold_alt": {}, "meta": {"arith": {"total": "45,500", "subtotal": "41,364", "tax": "4,136"}}}
+{"id": "cord-valid-14", "set": "cord", "gold": {"subtotal": "Rp 36.000", "tax": "Rp 3.600", "total": "Rp 39.600"}, "gold_alt": {}, "meta": {"arith": {"total": "Rp 39.600", "subtotal": "Rp 36.000", "tax": "Rp 3.600"}}}
+{"id": "cord-valid-15", "set": "cord", "gold": {"subtotal": "Rp 54.000", "tax": "Rp 5.400", "total": "Rp 59.400"}, "gold_alt": {}, "meta": {"arith": {"total": "Rp 59.400", "subtotal": "Rp 54.000", "tax": "Rp 5.400"}}}
+{"id": "cord-valid-18", "set": "cord", "gold": {"total": "25,000"}, "gold_alt": {}, "meta": {"arith": {"total": "25,000"}}}
+{"id": "cord-valid-26", "set": "cord", "gold": {"total": "Rp. 35.000"}, "gold_alt": {}, "meta": {"arith": {"total": "Rp. 35.000"}}}
+{"id": "cord-valid-28", "set": "cord", "gold": {"total": "22,000"}, "gold_alt": {}, "meta": {"arith": {"total": "22,000"}}}
+{"id": "cord-valid-30", "set": "cord", "gold": {"total": "21,000"}, "gold_alt": {}, "meta": {"arith": {"total": "21,000"}}}
+{"id": "cord-valid-32", "set": "cord", "gold": {"subtotal": "6.000", "total": "6.000"}, "gold_alt": {}, "meta": {"arith": {"total": "6.000", "subtotal": "6.000"}}}
+{"id": "cord-valid-34", "set": "cord", "gold": {"subtotal": "243,000", "tax": "25,758", "total": "283,338"}, "gold_alt": {}, "meta": {"arith": {"total": "283,338", "subtotal": "243,000", "tax": "25,758", "service_charge": "14,580"}}}
+{"id": "cord-valid-35", "set": "cord", "gold": {"subtotal": "261,000", "tax": "27,666", "total": "304,326"}, "gold_alt": {}, "meta": {"arith": {"total": "304,326", "subtotal": "261,000", "tax": "27,666", "service_charge": "15,660"}}}
+{"id": "cord-valid-36", "set": "cord", "gold": {"subtotal": "17,272", "tax": "1,727", "total": "18,999"}, "gold_alt": {}, "meta": {"arith": {"total": "18,999", "subtotal": "17,272", "tax": "1,727"}}}
+{"id": "cord-valid-40", "set": "cord", "gold": {"subtotal": "345,000", "tax": "34,500", "total": "379,500"}, "gold_alt": {}, "meta": {"arith": {"total": "379,500", "subtotal": "345,000", "tax": "34,500", "service_charge": "0", "discount": "0"}}}
+{"id": "cord-valid-43", "set": "cord", "gold": {"total": "278.000"}, "gold_alt": {}, "meta": {"arith": {"total": "278.000"}}}
+{"id": "cord-valid-44", "set": "cord", "gold": {"subtotal": "16.363", "tax": "1,636", "total": "17,999"}, "gold_alt": {}, "meta": {"arith": {"total": "17,999", "subtotal": "16.363", "tax": "1,636"}}}
+{"id": "cord-valid-45", "set": "cord", "gold": {"subtotal": "240,000", "tax": "26,160", "total": "287,760"}, "gold_alt": {}, "meta": {"arith": {"total": "287,760", "subtotal": "240,000", "tax": "26,160", "service_charge": "21,600"}}}
+{"id": "cord-valid-48", "set": "cord", "gold": {"subtotal": "55,908", "tax": "5,592", "total": "61,500"}, "gold_alt": {}, "meta": {"arith": {"total": "61,500", "subtotal": "55,908", "tax": "5,592"}}}
+{"id": "cord-valid-50", "set": "cord", "gold": {"total": "26,000"}, "gold_alt": {}, "meta": {"arith": {"total": "26,000"}}}
+{"id": "cord-valid-53", "set": "cord", "gold": {"total": "31.000"}, "gold_alt": {}, "meta": {"arith": {"total": "31.000"}}}
+{"id": "cord-valid-56", "set": "cord", "gold": {"subtotal": "20.000", "total": "20.000"}, "gold_alt": {}, "meta": {"arith": {"total": "20.000", "subtotal": "20.000"}}}
+{"id": "cord-valid-57", "set": "cord", "gold": {"subtotal": "247,500", "tax": "26,235", "total": "288,585"}, "gold_alt": {}, "meta": {"arith": {"total": "288,585", "subtotal": "247,500", "tax": "26,235", "service_charge": "14,850"}}}
+{"id": "cord-valid-62", "set": "cord", "gold": {"subtotal": "56,364", "tax": "5,636", "total": "62,000"}, "gold_alt": {}, "meta": {"arith": {"total": "62,000", "subtotal": "56,364", "tax": "5,636"}}}
+{"id": "cord-valid-64", "set": "cord", "gold": {"total": "20,000"}, "gold_alt": {}, "meta": {"arith": {"total": "20,000"}}}
+{"id": "cord-valid-65", "set": "cord", "gold": {"subtotal": "49.636", "tax": "4.964", "total": "54.600"}, "gold_alt": {}, "meta": {"arith": {"total": "54.600", "subtotal": "49.636", "tax": "4.964"}}}
+{"id": "cord-valid-70", "set": "cord", "gold": {"subtotal": "103,000", "tax": "11,073", "total": "121,798"}, "gold_alt": {}, "meta": {"arith": {"total": "121,798", "subtotal": "103,000", "tax": "11,073", "service_charge": "7,725"}}}
+{"id": "cord-valid-71", "set": "cord", "gold": {"subtotal": "20.000", "total": "20.000"}, "gold_alt": {}, "meta": {"arith": {"total": "20.000", "subtotal": "20.000"}}}
+{"id": "cord-valid-73", "set": "cord", "gold": {"total": "20,000"}, "gold_alt": {}, "meta": {"arith": {"total": "20,000"}}}
+{"id": "cord-valid-75", "set": "cord", "gold": {"subtotal": "60,454", "tax": "6,046", "total": "66,500"}, "gold_alt": {}, "meta": {"arith": {"total": "66,500", "subtotal": "60,454", "tax": "6,046"}}}
+{"id": "cord-valid-76", "set": "cord", "gold": {"total": "99.000"}, "gold_alt": {}, "meta": {"arith": {"total": "99.000"}}}
+{"id": "cord-valid-78", "set": "cord", "gold": {"subtotal": "154 000", "tax": "16 170", "total": "177.870"}, "gold_alt": {}, "meta": {"arith": {"total": "177.870", "subtotal": "154 000", "tax": "16 170", "service_charge": "7 700"}}}
+{"id": "cord-valid-79", "set": "cord", "gold": {"subtotal": "72.000", "total": "72.000"}, "gold_alt": {}, "meta": {"arith": {"total": "72.000", "subtotal": "72.000"}}}
+{"id": "cord-valid-82", "set": "cord", "gold": {"subtotal": "35.000", "total": "35.000"}, "gold_alt": {}, "meta": {"arith": {"total": "35.000", "subtotal": "35.000"}}}
+{"id": "cord-valid-86", "set": "cord", "gold": {"subtotal": "26,000", "total": "26,000"}, "gold_alt": {}, "meta": {"arith": {"total": "26,000", "subtotal": "26,000"}}}
+{"id": "cord-valid-96", "set": "cord", "gold": {"subtotal": "13,636", "tax": "1,159", "total": "12,750"}, "gold_alt": {}, "meta": {"arith": {"total": "12,750", "subtotal": "13,636", "tax": "1,159", "discount": "-2,045"}}}
+{"id": "cord-valid-98", "set": "cord", "gold": {"total": "100.000"}, "gold_alt": {}, "meta": {"arith": {"total": "100.000"}}}

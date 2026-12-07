@@ -1,0 +1,7 @@
+# Core + tests + scoring (what CI installs). Pinned to the versions used for the reported results.
+pydantic==2.14.4
+openpyxl==3.1.5
+openai==3.65.0
+numpy==2.5.5
+matplotlib==3.11.2
+pytest==9.2.0
