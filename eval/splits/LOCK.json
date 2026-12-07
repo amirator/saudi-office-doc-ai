@@ -1,0 +1,7 @@
+{
+ "cord_test.json": "8c20b4ef63dc49a71d413505d628fe8d65b34fe1593a67af413836a77445d69c",
+ "coru_ar_candidates.json": "82ef93cdbe9d6b8694a2aac8e1bea577430a9a3eacb3d75cbceb367bf3676104",
+ "dev_cord_validation.json": "cebbacc3c186b95041e1571485889e2eb0559a3a4c936c96449bd3f8487f66cf",
+ "dev_sroie_train.json": "3c96cad328b9c3be3984ceb58ffd03155d923820aab3f4406e67822c34aa404b",
+ "sroie_test.json": "50de1005c9c8a587347965c44ad5dbf3abd58fcf3a3e7a909db62e1b80664a3f"
+}
