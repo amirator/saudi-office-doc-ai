@@ -1,0 +1,41 @@
+order,image_file,script,vendor,vendor_alt,date,date_iso,total,vat,notes
+1,267618e9-5296-4041-b86f-dbf836561a09.jpg,latin_mixed,Breadfast,,"31 August, 2022",2022-08-31,159.50,17.19,English delivery receipt; VAT printed as included amount; total = Total Due box
+2,72b5daa3-3af9-4158-9bbc-4a6059c7714c.jpg,arabic,أولاد رجب- فرع الميرغني,,10/26/21,2021-10-26,46.54,,prices stated as VAT-inclusive but no VAT amount printed; date printed month-first
+6,12708b26-65af-4af1-809d-8d1fba06ddf1.jpg,arabic,PETS WORLD,,2022/12/03,2022-12-03,25.00,,Latin merchant name; Arabic field labels
+9,12985050-d563-445e-9741-bf76f51e44c0.jpg,arabic,DR . ALAA PHARMACY,,2022/09/19,2022-09-19,"1,135.00",,first digits of sale date covered by COPY stamp; read with printed-on date 2022/09/19
+10,00fb90ac-00a2-43cf-90fc-31d31bdeb71c.jpg,latin_mixed,MAKKA CENTER,مكة سنتر,"Nov 15, 22",2022-11-15,"1,265.00",,Arabic logo text مكة سنتر also printed; English field labels
+12,9ddae9da-b755-4730-8415-6ebe52cd6870.jpg,arabic,GOMLA MARKET,,11/09/2022,2022-09-11,126.50,,"date read day-first (Egyptian receipt), ambiguous; faint print"
+13,c85f9990-b939-4d5a-b3be-44a69d968e42.jpg,arabic,Carrefour,كارفور,17-Sep-2022,2022-09-17,357.05,11.62,bilingual tax invoice; dataset total box is the Arabic 'Sub Total' line (same value as total incl. VAT); VAT total on page 2
+16,015ee8d6-da50-4d95-a733-55407357a5e5.jpg,arabic,كازيون ماركت,,9/28/2022,2022-09-28,91.15,,prices stated VAT-inclusive; no VAT amount
+18,fa07bbe9-5cfb-40ae-91be-36aebbed8efe.jpg,arabic,قطونيل مصر,,2022/09/30,2022-09-30,210,,total printed in Arabic-Indic digits (٢١٠); transcribed as ASCII
+20,3fd919d0-a01e-4cc9-8175-18d50112596f.jpg,latin_mixed,Arafa Group - Wonderland Mall,,10/25/21,2021-10-25,229.98,,date printed month-first
+22,b208c919-8487-4cec-b20e-9a3f60ea6c8b.jpg,latin_mixed,TotalEnergies,,20-09-2022,2022-09-20,21.00,2.58,VAT amount printed in VAT summary
+24,176c08d3-37da-42bf-969e-34bc2caaac55.jpg,arabic,أولاد حسان ماركت,,16/10/2021,2021-10-16,143.00,,total = الصافي box
+26,48070547-f01c-4ebd-b1d1-818fa9c6e7ac.jpg,arabic,بيم,BIM,15.12.2021,2021-12-15,300.80,17.52,logo bilingual بيم/BIM; store line بيم ستورز; VAT = إجمالي الضرائب
+27,270b7127-2bf1-47f4-bf13-d5cf98b0c8a8.jpg,arabic,كازيون ماركت,,11/19/2022,2022-11-19,72.00,,date printed month-first
+28,0218a8ad-71b2-43b3-8e7d-bdcf3a59306c.jpg,latin_mixed,Carrefour market,كارفور ماركت,19/11/22,2022-11-19,44.95,,"total label TOT; prices include VAT, no VAT amount"
+29,6a859d2f-2650-4cb9-a92d-9e3ed35b3833.jpg,latin_mixed,McDonald's Merghany,,20/10/2021,2021-10-20,25.99,3.19,faint print; VAT line TAX OF 14.00%
+35,aa1c30ac-e283-4ae2-b8d7-efaad2e72542.jpg,latin_mixed,Cilantro Dar Al Fouad Hospital2,,01/09/202,,40.9,5.0,"year digit cut off in print, so date not scored; VAT line '* VAT'"
+39,06f88766-be95-493e-94cf-dc4dfd21dbc5.jpg,arabic,,,2022/10/15,2022-10-15,476.00,,"merchant logo dot-matrix and illegible, so vendor not labelled; date printed in Arabic-Indic digits"
+40,966519a9-dc2f-4bb5-89c8-0ca22246cb81.jpg,latin_mixed,Hardee's,Hardee's Americana Plaza,11/09/2022,2022-09-11,95.00,11.67,"dataset total box is the Cash line (same value as Dine In Total); date read day-first, ambiguous"
+44,33669ebc-78b1-4bbe-a160-4eba88992018.jpg,arabic,هايبر سامى سلامة و اولاده,,8/10/2021,2021-10-08,52.50,,"date read day-first, ambiguous; photo at an angle"
+48,3e7af3fa-ec3f-49a7-be55-c24db85e8e58.jpg,arabic,SQUARE Jeans,,2022/11/11,2022-11-11,210.00,,Latin brand name with Arabic branch line سموحة; crumpled
+49,1c804083-67a3-482c-8d15-0c3c1a0a0006.jpg,latin_mixed,Dragos,Dragos - October Branch,2022/09/02,2022-09-02,62.70,7.70,Subtotal 55.00 + VAT 7.70 = 62.70
+51,18ce2f04-24dd-42c8-9711-6e16d2a8e2bb.jpg,arabic,welfare,Zaher Dairy Products,13/12/2022,2022-12-13,496.00,,logo also reads ألبان زاهر
+55,789dfb8f-fe0a-4292-bf45-a92636e82c21.jpg,latin_mixed,Géant,Géant Triumph Store,09/11/22,2022-11-09,759.00,11.30,"logo also جيان; VAT column 11.30 on 14% line; date day-first, ambiguous"
+56,20e6adac-91d5-4f88-8837-ae66297ac66f.jpg,arabic,أسواق FATHA..A للجملة الهانوفيل,,17/09/2022,2022-09-17,211.45,,total = القيمة المستحقة
+60,0111f21d-c2e2-45b0-9610-90d7919eebff.jpg,arabic,BUBBLY,,24/12/2022,2022-12-24,166.00,,Latin logo; Arabic field labels
+61,03e568b9-d312-4287-9e71-08999d7b8d26.jpg,latin_mixed,Carrefour,Carrefour MALL OF EGYPT,28/10/21,2021-10-28,93.87,,faint dot-matrix date
+62,1a57cc9a-a987-45c7-a29c-a89034cf5a9c.jpg,arabic,حضر موت,,2022-12-24,2022-12-24,57.00,,total = الصافي
+63,3356f66c-a9e4-4f34-9b30-29ad9328a9bf.jpg,latin_mixed,Carrefour,Carrefour CITY LIGHT,20/09/22,2022-09-20,603.39,,long receipt; total label TOT
+65,11098687-b061-4746-b9e8-0aec52018f05.jpg,latin_mixed,ZOEYA Beauty Lounge,,28/06/2022,2022-06-28,490.00,60.18,Sub-Total 429.82 + VAT 60.18 = 490.00; last digit of Due clipped by paper edge
+68,575781ab-f52d-4335-97be-a792321d30bb.jpg,arabic,خير زمان,,10/18/2021,2021-10-18,10.00,,dot-matrix logo; date printed month-first; prices stated VAT-inclusive
+70,2cd60d5e-abf0-42a2-83b7-f88395b6d670.jpg,latin_mixed,McDonald's Palm Strip,,21/10/2021,2021-10-21,55.00,,"tax amount line cut off at photo edge, so VAT not labelled"
+71,09217164-fc8b-4b46-bc20-3039ae556299.jpg,latin_mixed,Carrefour,Carrefour MALL OF EGYPT,24/06/22,2022-06-24,131.50,,"prices include VAT, no VAT amount"
+72,d7c4b886-b11d-4ab7-9b61-36f319842156.jpg,arabic,محلات اولاد الحاج رجب للخضروات و الفاكهة,,26/10/2021,2021-10-26,113.86,,merchant name wraps over two lines
+74,df562943-65f1-4dec-a01f-39aee15451ce.jpg,latin_mixed,LIDO ITALY,,2022/09/15,2022-09-15,77.86,9.56,Net 60.98 + service 7.32 + VAT 9.56 = 77.86
+82,0044427e-6123-423c-b44d-b04aa57c3b97.jpg,arabic,قصر الكبابجي,,5/14/2022,2022-05-14,1591.52,,branch line El Shikh Zayed; includes service 170.52; prices stated VAT-inclusive
+85,0cb27679-390e-4549-925d-a028ca94fcf8.jpg,latin_mixed,Breadfast,,"12 August, 2022",2022-08-12,243.34,6.88,VAT printed as included amount
+87,164fd2d7-d40b-4e7a-b4c4-2cab975cdac1.jpg,latin_mixed,Dekernes Town,TOWN TEAM,5/11/2022,2022-05-11,1816.00,,"date read month-first (US-style time with PM), ambiguous; Arabic branch name تلون دكرنس"
+89,6ddd73ce-6c0a-49e0-9729-0d6110ac4806.jpg,latin_mixed,STOCK كيرومينا,كيرومينا STOCK,2022/09/07,2022-09-07,35.00,,bilingual merchant name; English total label; crumpled
+97,52c8c774-313f-4369-939c-8ac2fa77bc6d.jpg,latin_mixed,Etoile,Etoile Gasr elswes,18/09/2022,2022-09-18,134.40,16.51,Sub Total 105.26 + Service 12.63 + VAT 16.51 = 134.40

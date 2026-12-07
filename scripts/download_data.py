@@ -94,9 +94,14 @@ def coru_images(names: list[str], dest_dir: Path) -> list[dict]:
     if need:
         zf = zipfile.ZipFile(HttpRangeFile(url(*CORU_ZIP)))
         index = {Path(i.filename).name: i for i in zf.infolist() if not i.is_dir()}
+        missing = [n for n in need if n not in index]
+        (dest_dir / "MISSING_FROM_ZIP.txt").write_text("\n".join(missing) + "\n")
         for n in need:
-            (dest_dir / n).write_bytes(zf.read(index[n]))
+            if n in index:
+                (dest_dir / n).write_bytes(zf.read(index[n]))
     for n in names:
+        if not (dest_dir / n).exists():
+            continue
         p = dest_dir / n
         out.append({"file": str(p.relative_to(ROOT)), "bytes": p.stat().st_size, "sha256": sha256(p)})
     return out
@@ -115,7 +120,8 @@ def main(argv: list[str]):
                                   "sha256": sha256(dest)})
     ids = ROOT / "eval" / "splits" / "coru_ar_candidates.json"
     if ids.exists() and "--coru" in argv:
-        names = json.loads(ids.read_text())["candidates"]
+        n = int(argv[argv.index("--coru") + 1]) if len(argv) > argv.index("--coru") + 1 else 80
+        names = json.loads(ids.read_text())["candidates"][:n]
         manifest["coru_images"] = coru_images(names, EXT / "coru_images")
         manifest["coru_zip"] = url(*CORU_ZIP)
     (EXT / "MANIFEST.json").write_text(json.dumps(manifest, indent=1))
