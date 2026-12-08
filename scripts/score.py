@@ -53,6 +53,40 @@ def paired(rows_a, rows_b) -> dict:
     return out
 
 
+def ocr_ceiling(name: str) -> dict:
+    """How often the gold value can be found in the cached OCR text at all (same `grounded` test the
+    review rule uses). An upper bound for any extractor that copies from the OCR text."""
+    from sodai.receipts import grounded
+    from collections import Counter
+    hit, n = Counter(), Counter()
+    for d, text in load_set(name):
+        for f, g in d.gold.items():
+            if f == "date" and name.startswith("coru"):
+                g = d.meta["date_printed"]
+            alts = [g] + ([d.gold_alt[f]] if f in d.gold_alt else [])
+            n[f] += 1; hit[f] += any(grounded(a, text) for a in alts)
+    return {f: {"found": hit[f], "n": n[f], "rate": hit[f] / n[f]} for f in n}
+
+
+def wall_time(prov: str) -> dict:
+    """Honest timing: measured segment wall time from runinfo.json, plus the sum of per-document
+    model seconds. Rows written by a run that was killed before runinfo recorded a segment have
+    per-document seconds only (cord_test: the first 7 rows)."""
+    info = json.loads((PRED_DIR / prov / "runinfo.json").read_text())
+    out = {}
+    for s, rec in info["sets"].items():
+        P = load_preds(PRED_DIR / prov / f"{s}.jsonl")
+        secs = [r["seconds"] for r in P.values()]
+        segs = rec.get("segments")
+        covered = sum(sg["newly_written"] for sg in segs) if segs else rec["docs"]
+        uncovered = [i for i in list(P)[: len(P) - covered]] if segs else []
+        out[s] = {"docs": len(P), "segment_wall_seconds": rec["wall_seconds"], "docs_in_segments": covered,
+                  "docs_without_segment_timing": len(uncovered),
+                  "per_doc_seconds_of_those": round(sum(P[i]["seconds"] for i in uncovered), 1),
+                  "sum_per_doc_seconds": round(sum(secs), 1), "median_per_doc_seconds": round(sorted(secs)[len(secs) // 2], 1)}
+    return out
+
+
 def gold_rule_check() -> dict:
     """The frozen arithmetic rule applied to CORD test GOLD values (no model): false alarms on clean
     gold and catch rate on the same seeded mutations applied to the gold numbers."""
@@ -125,8 +159,14 @@ def main(argv=None):
         res["sets"].setdefault("clean_all", {})[p] = ci_metrics([r for s in CLEAN for r in all_rows[p][s]])
     res["paired_model_minus_baseline"]["clean_all"] = paired([r for s in CLEAN for r in all_rows[a.model][s]],
                                                              [r for s in CLEAN for r in all_rows[a.baseline][s]])
+    res["ocr_ceiling"] = {s: ocr_ceiling(s) for s in CLEAN}
+    res["wall_time"] = wall_time(a.model)
     res["arithmetic"] = {"gold_rule_check": gold_rule_check(),
                          "end_to_end": {p: mutation_metrics(p) for p in (a.model, a.baseline)}}
+    mut_ids = [d.id for d, _ in load_set("cord_test_mut")]
+    Pm, Pb = load_preds(PRED_DIR / a.model / "cord_test_mut.jsonl"), load_preds(PRED_DIR / a.baseline / "cord_test_mut.jsonl")
+    d = paired_diff_ci([bool(Pm[i]["needs_review"]) for i in mut_ids], [bool(Pb[i]["needs_review"]) for i in mut_ids], [1] * len(mut_ids))
+    res["arithmetic"]["paired_catch_by_review_model_minus_baseline"] = {"value": d[0], "lo": d[1], "hi": d[2], "n": len(mut_ids)}
     (OUT / "results.json").write_text(json.dumps(res, indent=1, ensure_ascii=False), encoding="utf-8")
 
     # long CSV
@@ -164,27 +204,40 @@ def chart(res, model, base):
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
-    panels = [("Field match (normalised)", "field_norm", ["cord_test", "sroie_test", "coru_ar40:arabic", "coru_ar40:latin_mixed"]),
-              ("Review-queue recall", "review_recall", ["cord_test", "sroie_test", "coru_ar40", "cord_test_mut"]),
-              ("Review-queue precision", "review_precision", ["cord_test", "sroie_test", "coru_ar40", "cord_test_mut"])]
     labels = {"cord_test": "CORD test\n(n=100)", "sroie_test": "SROIE test\n(n=361)", "coru_ar40": "CORU 40",
               "coru_ar40:arabic": "CORU Arabic\n(n=20)", "coru_ar40:latin_mixed": "CORU Latin/mixed\n(n=20)",
-              "cord_test_mut": "CORD mutated\ncopies"}
-    fig, axes = plt.subplots(1, 3, figsize=(15, 4.8))
-    for ax, (title, k, sets) in zip(axes, panels):
-        for j, (p, lab, col) in enumerate([(model, "Qwen2.5-1.5B (local)", "#2b6cb0"), (base, "Regex/OCR rules", "#a0aec0")]):
-            vals = [res["sets"][s][p][k] for s in sets]
+              "cord_test_mut": "CORD mutated\n(n=84)"}
+    names = [(model, "Qwen2.5-1.5B (local CPU)", "#2b6cb0"), (base, "Regex/OCR rules baseline", "#a0aec0")]
+
+    def bars(ax, cats, getter, title):
+        for j, (p, lab, col) in enumerate(names):
+            vals = [getter(p, c) for c in cats]
             v = [x["value"] for x in vals]
-            err = [[max(0, x["value"] - x["lo"]) for x in vals], [max(0, x["hi"] - x["value"]) for x in vals]]
-            xs = [i + (j - 0.5) * 0.38 for i in range(len(sets))]
+            err = [[max(0, x["value"] - x.get("lo", x["value"])) for x in vals], [max(0, x.get("hi", x["value"]) - x["value"]) for x in vals]]
+            xs = [i + (j - 0.5) * 0.38 for i in range(len(cats))]
             ax.bar(xs, v, 0.38, yerr=err, capsize=3, label=lab, color=col)
             for xx, vv in zip(xs, v):
-                if not math.isnan(vv):
-                    ax.text(xx, 0.02, f"{vv:.2f}", ha="center", va="bottom", fontsize=8, color="white" if j == 0 else "black")
-        ax.set_xticks(range(len(sets))); ax.set_xticklabels([labels[s] for s in sets], fontsize=8)
+                ax.text(xx, 0.02, f"{vv:.2f}", ha="center", va="bottom", fontsize=8, color="white" if j == 0 else "black")
+        ax.set_xticks(range(len(cats))); ax.set_xticklabels([c[1] for c in cats], fontsize=8)
         ax.set_ylim(0, 1.05); ax.set_title(title, fontsize=11)
-    axes[0].legend(fontsize=8, loc="upper right")
-    fig.suptitle("Held-out receipts, local CPU only. Bars: 95% bootstrap CI. CORU labels: one AI annotator, single pass.", fontsize=10)
+
+    fig, axes = plt.subplots(1, 3, figsize=(15, 4.8))
+    fs = [(s, labels[s]) for s in ["coru_ar40:arabic", "coru_ar40:latin_mixed", "cord_test", "sroie_test"]]
+    bars(axes[0], fs, lambda p, c: res["sets"][c[0]][p]["field_norm"], "Field match, normalised (higher = better)")
+    rs = [(s, labels[s]) for s in ["coru_ar40:arabic", "cord_test", "sroie_test", "cord_test_mut"]]
+    bars(axes[1], rs, lambda p, c: res["sets"][c[0]][p]["review_recall"], "Review-queue recall: wrong receipts caught")
+    E = res["arithmetic"]["end_to_end"]
+    ar = [("all", "Mutations caught\nby review (n=84)"), ("rule", "Mutations caught by\narithmetic rule (n=84)"),
+          ("fa", "False arithmetic alarm\non clean originals (n=56)")]
+
+    def g(p, c):
+        if c[0] == "all": return E[p]["all"]["caught_by_review"]
+        if c[0] == "rule": return E[p]["all"]["caught_by_arithmetic_rule"]
+        return {"value": E[p]["clean_counterparts"]["arithmetic_false_alarm"]}
+    bars(axes[2], ar, g, "Seeded arithmetic errors (CORD test)")
+    axes[0].legend(fontsize=8, loc="upper left")
+    fig.suptitle("Held-out receipts, local CPU only. Error bars: 95% document bootstrap CI. "
+                 "CORU labels: one AI annotator, single pass, spot re-check.", fontsize=10)
     fig.tight_layout()
     fig.savefig(OUT / "chart.png", dpi=130)
 

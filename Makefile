@@ -30,13 +30,14 @@ tune:             ## dev-only runs (CORD validation + SROIE train); appends to e
 	$(PY) scripts/tune_dev.py --provider rules --note "make tune"
 	$(PY) scripts/tune_dev.py --provider llama --note "make tune"
 
-eval:             ## SLOW (~1.5 h on 8 CPU cores): held-out runs, baseline + local model
+eval:             ## SLOW (~3 h of model time on 8 CPU cores; resumable): held-out runs, baseline + local model
 	@if pgrep -af 'locust|loadtest' >/dev/null; then echo "a load test is running; wait for it"; exit 1; fi
 	$(PY) scripts/run_eval.py --provider rules
 	$(PY) scripts/run_eval.py --provider llama
 
 score:            ## metrics + CIs + chart from committed predictions (no model needed)
 	$(PY) scripts/score.py --model $(MODEL_NAME) --baseline regex-ocr-rules
+	$(PY) scripts/write_results_md.py
 
 test:
 	$(PY) -m pytest -q -m "not slow"

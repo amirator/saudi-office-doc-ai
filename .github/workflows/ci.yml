@@ -19,7 +19,7 @@ jobs:
       - name: Mock benchmark (synthetic office documents, unchanged from v0.1)
         run: sodai benchmark --provider mock --out reports/ci_benchmark_mock.json
   slow-eval:
-    # Manual only: downloads ~2.5 GB (datasets + GGUF model) and runs ~1.5 h of CPU inference.
+    # Manual only: downloads ~2.5 GB (datasets + GGUF model) and runs ~3 h of CPU inference.
     if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 300
