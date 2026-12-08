@@ -1,0 +1,59 @@
+{
+ "provider": "llama-qwen2.5-1.5b-instruct-q4_k_m",
+ "hardware": {
+  "cpu": "Intel(R) Xeon(R) Processor",
+  "cores": 8,
+  "ram_gb": 15.6,
+  "python": "3.13.5",
+  "gpu": null
+ },
+ "sets": {
+  "coru_ar40": {
+   "docs": 40,
+   "started": "2026-12-07T09:26:13+03:00",
+   "wall_seconds": 1626.5
+  },
+  "cord_test_mut": {
+   "docs": 84,
+   "started": "2026-12-07T09:53:20+03:00",
+   "wall_seconds": 1167.4
+  },
+  "cord_test": {
+   "docs": 100,
+   "started": "2026-12-07T12:12:57+03:00",
+   "wall_seconds": 8384.5,
+   "segments": [
+    {
+     "started": "2026-12-07T12:12:57+03:00",
+     "finished": "2026-12-07T14:32:42+03:00",
+     "wall_seconds": 8384.5,
+     "already_done": 7,
+     "newly_written": 93,
+     "status": "complete"
+    }
+   ],
+   "done": 100
+  },
+  "sroie_test": {
+   "docs": 361,
+   "started": "2026-12-07T14:32:42+03:00",
+   "wall_seconds": 25067.8,
+   "segments": [
+    {
+     "started": "2026-12-07T14:32:42+03:00",
+     "finished": "2026-12-07T21:30:30+03:00",
+     "wall_seconds": 25067.8,
+     "already_done": 0,
+     "newly_written": 361,
+     "status": "complete"
+    }
+   ],
+   "done": 361
+  }
+ },
+ "prompt_version": "v2",
+ "seed": 7,
+ "temperature": 0.0,
+ "max_tokens": 256,
+ "model_file": "qwen2.5-1.5b-instruct-q4_k_m.gguf"
+}

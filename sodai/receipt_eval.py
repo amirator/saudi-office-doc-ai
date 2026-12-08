@@ -51,26 +51,50 @@ def set_family(name: str) -> str:
     return name.split("_")[0]
 
 
-def run_set(provider, name: str, out: Path, docs=None, resume: bool = True, log_every: int = 10) -> Path:
+def existing_ids(path: Path) -> list[str]:
+    """Ids already written to a predictions JSONL. Incomplete last lines are skipped."""
+    if not path.exists():
+        return []
+    ids = []
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if not line.strip():
+            continue
+        try:
+            ids.append(json.loads(line)["id"])
+        except json.JSONDecodeError:
+            continue
+    return ids
+
+
+def run_set(provider, name: str, out: Path, docs=None, resume: bool = True, log_every: int = 10,
+            on_progress=None) -> dict:
+    """Append one prediction per document. With resume=True (the default), ids already in `out`
+    are skipped and the file is never truncated."""
     docs = docs if docs is not None else load_set(name)
     fam = set_family(name)
     out.parent.mkdir(parents=True, exist_ok=True)
-    done = set()
-    if resume and out.exists():
-        done = {json.loads(l)["id"] for l in out.read_text(encoding="utf-8").splitlines() if l.strip()}
+    done = existing_ids(out) if resume else []
+    already = set(done)
+    remaining = [pair for pair in docs if pair[0].id not in already]
     t0 = time.time()
-    with out.open("a", encoding="utf-8") as f:
-        for i, (d, text) in enumerate(docs):
-            if d.id in done:
-                continue
-            r = process_receipt(text, provider, d.id, SET_STYLE[fam], SET_REQUIRED[fam], tuple(SET_FIELDS[fam]))
-            row = asdict(r)
-            row["id"] = d.id
-            row["needs_review"] = r.needs_review
-            f.write(json.dumps(row, ensure_ascii=False) + "\n"); f.flush()
-            if log_every and i % log_every == 0:
-                print(f"{name} {provider.name} {i+1}/{len(docs)} {time.time()-t0:.0f}s", flush=True)
-    return out
+    written = 0
+    print(f"{name} {provider.name}: {len(already)} already in {out.name}, {len(remaining)} remaining", flush=True)
+    if remaining:
+        # always append; never "w"
+        with out.open("a", encoding="utf-8") as f:
+            for d, text in remaining:
+                r = process_receipt(text, provider, d.id, SET_STYLE[fam], SET_REQUIRED[fam], tuple(SET_FIELDS[fam]))
+                row = asdict(r)
+                row["id"] = d.id
+                row["needs_review"] = r.needs_review
+                f.write(json.dumps(row, ensure_ascii=False) + "\n"); f.flush()
+                written += 1
+                if on_progress:
+                    on_progress(already=len(already), newly_written=written, total=len(docs), elapsed=time.time() - t0)
+                if log_every and (written == 1 or written % log_every == 0 or written == len(remaining)):
+                    print(f"{name} {provider.name} {len(already)+written}/{len(docs)} "
+                          f"(+{written} this segment) {time.time()-t0:.0f}s", flush=True)
+    return {"already": len(already), "newly_written": written, "total": len(docs), "wall_seconds": round(time.time() - t0, 1)}
 
 
 def load_preds(path: Path) -> dict[str, dict]:

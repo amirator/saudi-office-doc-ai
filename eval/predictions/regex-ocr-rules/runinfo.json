@@ -1,0 +1,32 @@
+{
+ "provider": "regex-ocr-rules",
+ "hardware": {
+  "cpu": "Intel(R) Xeon(R) Processor",
+  "cores": 8,
+  "ram_gb": 15.6,
+  "python": "3.13.5",
+  "gpu": null
+ },
+ "sets": {
+  "coru_ar40": {
+   "docs": 40,
+   "started": "2026-12-07T09:26:10+03:00",
+   "wall_seconds": 0.0
+  },
+  "cord_test_mut": {
+   "docs": 84,
+   "started": "2026-12-07T09:26:10+03:00",
+   "wall_seconds": 0.0
+  },
+  "cord_test": {
+   "docs": 100,
+   "started": "2026-12-07T09:26:10+03:00",
+   "wall_seconds": 0.0
+  },
+  "sroie_test": {
+   "docs": 361,
+   "started": "2026-12-07T09:26:10+03:00",
+   "wall_seconds": 0.3
+  }
+ }
+}
